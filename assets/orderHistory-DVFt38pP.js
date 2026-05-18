@@ -1,0 +1,1 @@
+const t="brickly:orders";function o(){if(typeof window>"u")return[];try{const r=window.localStorage.getItem(t);if(!r)return[];const e=JSON.parse(r);return Array.isArray(e)?e:[]}catch{return[]}}function s(r){if(typeof window>"u")return;const e=o().filter(i=>i.id!==r.id),n=[r,...e].slice(0,50);window.localStorage.setItem(t,JSON.stringify(n))}export{o as g,s};
